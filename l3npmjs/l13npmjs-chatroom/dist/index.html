@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Chat Rooms</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+      <script type="module" crossorigin src="/assets/index-BfNKvXGu.js"></script>
+      <link rel="stylesheet" crossorigin href="/assets/index-tn0RQdqM.css">
+    </head>
+    <body class="bg-stone-900">
+
+        <section class="flex">
+
+            <div class="w-16 h-screen bg-white flex flex-col items-center py-8 space-y-8">
+
+                <a href="javascript:void(0);" class="text-gray-500 rounded-lg p-2 transition-colors duration-200 hover:bg-gray-100 hover:text-gray-600"><i class="fas fa-home"></i></a>
+                <a href="javascript:void(0);" class="bg-blue-100 text-gray-500 rounded-lg p-2 transition-colors duration-200 hover:bg-gray-100 hover:text-gray-600"><i class="fas fa-users"></i></a>
+                <a href="javascript:void(0);" class="text-gray-500 rounded-lg p-2 transition-colors duration-200 hover:bg-gray-100 hover:text-gray-600"><i class="fas fa-chart-bar"></i></a>
+                <a href="javascript:void(0);" class="text-gray-500 rounded-lg p-2 transition-colors duration-200 hover:bg-gray-100 hover:text-gray-600"><i class="fas fa-chart-pie"></i></a>
+                <a href="javascript:void(0);" class="text-gray-500 rounded-lg p-2 transition-colors duration-200 hover:bg-gray-100 hover:text-gray-600"><i class="fas fa-envelope"></i></a>
+                <a href="javascript:void(0);" class="text-gray-500 rounded-lg p-2 transition-colors duration-200 hover:bg-gray-100 hover:text-gray-600"><i class="fas fa-cogs"></i></a>
+            
+            </div>
+
+            <div class="w-64 h-screen bg-white border-l px-2 py-8 overflow-y-auto">
+
+                <h3 class="text-gray-700 text-lg text-center font-medium inline px-5">Chat Room</h3>
+                <p class="text-gray-700 text-sm text-center font-medium px-5">1/6</p>
+                
+
+                <div class="mt-8 space-y-5">
+
+                    <div class="chatrooms">
+                        <button type="button" class="w-full flex items-center border-b px-5 py-2 gap-x-3.5 transition-colors duration-300 hover:bg-gray-400 focus:outline-none">
+                            <img src="/assets/general-jKWFkwte.png" class="w-10 h-10 object-cover rounded-full" alt="general" />
+                            <div class="text-left">
+                                <h3 class="text-small text-gray-700 font-medium capitalize">General</h3>
+                                <p class="text-xs text-gray-500">public</p>
+                            </div>
+                        </button>
+
+                        <button type="button" class="w-full flex items-center border-b px-5 py-2 gap-x-3.5 transition-colors duration-300 hover:bg-gray-400 focus:outline-none">
+                            <img src="/assets/information-CY3JKLha.png" class="w-10 h-10 object-cover rounded-full" alt="general" />
+                            <div class="text-left">
+                                <h3 class="text-small text-gray-700 font-medium capitalize"> Information</h3>
+                                <p class="text-xs text-gray-500">public</p>
+                            </div>
+                        </button>
+
+                        <button type="button" class="w-full flex items-center border-b px-5 py-2 gap-x-3.5 transition-colors duration-300 hover:bg-gray-400 focus:outline-none">
+                            <img src="/assets/nodejs-BXcG4YML.png" class="w-10 h-10 object-cover rounded-full" alt="general" />
+                            <div class="text-left">
+                                <h3 class="text-small text-gray-700 font-medium capitalize">Node Js</h3>
+                                <p class="text-xs text-gray-500">public</p>
+                            </div>
+                        </button>
+
+                        <button type="button" class="w-full flex items-center border-b px-5 py-2 gap-x-3.5 transition-colors duration-300 hover:bg-gray-400 focus:outline-none">
+                            <img src="/assets/reactjs-B-HefMdO.png" class="w-10 h-10 object-cover rounded-full" alt="general" />
+                            <div class="text-left">
+                                <h3 class="text-small text-gray-700 font-medium capitalize">React Js</h3>
+                                <p class="text-xs text-gray-500">public</p>
+                            </div>
+                        </button>
+
+                        <button type="button" class="w-full flex items-center border-b px-5 py-2 gap-x-3.5 transition-colors duration-300 hover:bg-gray-400 focus:outline-none">
+                            <img src="/assets/laravel-CA6c1EpJ.png" class="w-10 h-10 object-cover rounded-full" alt="general" />
+                            <div class="text-left">
+                                <h3 class="text-small text-gray-700 font-medium capitalize">Laravel</h3>
+                                <p class="text-xs text-gray-500">public</p>
+                            </div>
+                        </button>
+
+                        <button type="button" class="w-full flex items-center border-b px-5 py-2 gap-x-3.5 transition-colors duration-300 hover:bg-gray-400 focus:outline-none">
+                            <img src="/assets/python-Ct1z6peE.png" class="w-10 h-10 object-cover rounded-full" alt="general" />
+                            <div class="text-left">
+                                <h3 class="text-small text-gray-700 font-medium capitalize">Python</h3>
+                                <p class="text-xs text-gray-500">public</p>
+                            </div>
+                        </button>
+                    </div>
+
+                    <form class="my-3 user-form" action="" method="">
+                        <input type="text" name="username" id="username" class="block w-full border border-gray-300 focus:outline-none px-4 py-2" placeholder="User Name..." required />
+                        <span class="text-gray-600 text-sm msg">name updated to aung aung</span>
+                    </form>
+                    
+                </div>
+            </div>
+
+            <div class="w-full h-screen bg-white border-l px-2 py-5 ">
+                
+                <div class="mt-12  chat-container">
+                    <ul class="h-[85vh] space-y-5 overflow-y-auto chat-ul">
+                        <!-- <li class="shadow rounded-lg px-4 py-2">
+                            <div class="flex justify-between">
+                                <h3 class="text-gray-600 font-medium text-sm">Guest</h3>
+                                <i class="text-gray-300 text-xs">19 minutes ago</i>
+                                
+                            </div>
+                            <p class="text-gray-600 text-sm">Lorem ipsum dolor, sit amet 
+                                                            consectetur adipisicing elit. 
+                                                            Cumque maiores esse quis dolor quibusdam, 
+                                                            temporibus ex unde rem. Voluptates possimus, 
+                                                            nam inventore tempore modi nulla asperiores dolor et 
+                                                            expedita delectus!</p>
+                        </li>
+
+                        <li class="shadow rounded-lg px-4 py-2">
+                            <div class="flex justify-between">
+                                <h3 class="text-gray-600 font-medium text-sm">Guest</h3>
+                                <i class="text-gray-300 text-xs">19 minutes ago</i>
+                                
+                            </div>
+                            <p class="text-gray-600 text-sm">Lorem ipsum dolor, sit amet 
+                                                            consectetur adipisicing elit. 
+                                                            Cumque maiores esse quis dolor quibusdam, 
+                                                            temporibus ex unde rem. Voluptates possimus, 
+                                                            nam inventore tempore modi nulla asperiores dolor et 
+                                                            expedita delectus!</p>
+                        </li> -->
+                    </ul>
+
+                    <div class="border-t ">
+                        <form action="" method="" class="flex item-center my-3 chat-form">
+                            <input type="text" name="message" id="message" class="flex-grow border text-md border-gray-300 focus:outline-none px-4 py-1" placeholder="Type your Message..." required />
+                            <button type="submit" class="bg-blue-500 text-white justify-center flex item-center px-4 py-2 hover:bg-blue-600 focus:outline-none"><i class="fa-solid fa-message"></i></button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+
+
+        </section>
+
+
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script src="https://cdn.jsdelivr.net/npm/date-fns@3.6.0/cdn.min.js"></script>
+        
+    </body>
+</html>
+
+
+
+

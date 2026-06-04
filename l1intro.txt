@@ -1,0 +1,99 @@
+https://firebase.google.com
+
+click Go to console > creat a project
+project name : My First project
+terms = checked
+confirm = checked
+click continue
+Enable Google Analystic for this project = unchecked
+click Creat project > continue 
+
+
+=> Register An App fow Web
+
+Click </> {web icon}
+Register App = My First App for website
+Also set up hosting = unchecked
+click "Register App"
+
+Click "Continue to console"
+
+=> Get Firebase SDK Code (Software Development Kit)
+Click Left Side Bar "Project Overview" . Project Setting . You can see ypur app code.
+
+
+-------------------------------------------------
+
+  <script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  const firebaseConfig = {
+    apiKey: "AIzaSyCcY8beO-b5rb5XrySXZZEmVsoRHf4RhbU",
+    authDomain: "my-first-project-14add.firebaseapp.com",
+    projectId: "my-first-project-14add",
+    storageBucket: "my-first-project-14add.firebasestorage.app",
+    messagingSenderId: "756533429428",
+    appId: "1:756533429428:web:ccea93aeaccc2afc5d43e1"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+</script>
+
+=> Setting Up Firebase VIA NPM ( Javascript Node)
+
+https://nodejs.org/Enable
+
+=> Download 
+https://nodejs.org/en/download
+
+
+=> Nodemin (auto restart after save (ctl + s))
+
+(before = just for knowledge why we need nodemon)
+
+ctl + s
+ctl+c
+node server.js
+
+
+ctl+s
+rs
+
+(after = nodemon)
+
+nodemin server.js
+ctl+s
+
+=> install (Global install)
+npm install -g nodemon
+
+=> Specific Project (optional)
+npm install --save-dev nodemon
+
+=> Using nodemon
+nodemon server.js
+
+=> Add Nodemon to package.json(optional)
+
+"scripts":{
+  "start":"node server.js" (onlt one is need) <= just one start
+  "dev":"nodeon server.js" <= always run server
+}
+
+
+Then you can run nodemi with :
+
+npm run start <= just one start
+npm run dev <= always run server
+
+=> check version
+nodemon -v
+
+https://www.npmjs.com/package/nodemon
+
+........................................................................................................................

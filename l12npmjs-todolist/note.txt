@@ -1,0 +1,32 @@
+// Express Server Install
+
+// npm install express      or npm install express@lastest
+
+
+=> How to use Vite
+
+1.Install
+    npm install --save-dev vite
+
+2. Creat a new file as vite.config.js
+    import {defineConfig} from 'vite';
+
+    export default defineConfig({
+        root:'./src',
+        build:{
+            outDir:'../dist',
+        }
+    });
+
+
+3.Update package.json
+    "scripts": {
+    "dev":"vite",
+    "build": "vite build"
+  },
+
+4.Run build the app for production
+    npm run build
+
+5. Run Vite in development server
+    npm run dev

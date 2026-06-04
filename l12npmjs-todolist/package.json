@@ -1,0 +1,21 @@
+{
+  "name": "l12npmjs-todolist",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "firebase": "^12.6.0"
+  },
+  "type": "module",
+  "devDependencies": {
+    "vite": "^7.2.4"
+  }
+}

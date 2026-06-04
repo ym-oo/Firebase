@@ -1,0 +1,81 @@
+// Express Server Install
+
+// npm install express      or npm install express@lastest
+
+
+=> How to use Vite
+
+1.Install
+    npm install --save-dev vite
+
+2. Creat a new file as vite.config.js
+    import {defineConfig} from 'vite';
+
+    export default defineConfig({
+        root:'./src',
+        build:{
+            outDir:'../dist',
+        }
+    });
+
+
+3.Update package.json
+    "scripts": {
+    "dev":"vite",
+    "build": "vite build"
+  },
+
+4.Run build the app for production
+    npm run build
+
+5. Run Vite in development server
+    npm run dev
+
+---------------------------------------------------------------------------------------
+
+
+
+=> Enable Email/Password Authentication
+
+Make Sure you have enable Email/Password authentication in your firebase console.
+
+Authentication > Sign-in Method
+Ensure Email/Password is enabled
+Save the changes
+
+=> Enable Google Sign_In in firebase console
+
+Authentication > Sign-in Method
+Enable Google under the list of providers
+
+Public-facing name for project = you firebase project id
+support email for project = you firebase gmail address
+Save the changes
+
+---------------------------------------------------------------------------------------
+
+Customize the password reset email template
+ypu can customize the password reset email link to redirected user to a specific page in you app.
+
+Authentication > Templates > Password Reset > click edit pen
+
+---------------------------------------------------------------------------------------
+
+
+=> How to Install Tailwind Css
+
+1.Install Tailwind Css
+https://tailwindcss.com/docs/installation/using-postcss
+
+npm install tailwindcss @tailwindcss/postcss postcss
+
+create postcss.config.js
+Add config in postcss.config.js
+    export default {
+    plugins: {
+        "@tailwindcss/postcss": {},
+    }
+    }
+
+
+---------------------------------------------------------------------------------------
